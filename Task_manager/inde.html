@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <style>
+        /* Essential CSS for your JS logic to work */
+        .high { color: red; font-weight: bold; }
+        .medium { color: orange; }
+        .low { color: green; }
+        
+        .completed { 
+            text-decoration: line-through; 
+            color: gray; 
+        }
+
+        li { 
+            display: flex; 
+            justify-content: space-between; 
+            margin-bottom: 5px; 
+            width: 300px;
+        }
+
+        span { cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <h2>My Task List</h2>
+
+    <div>
+        <input type="text" id="taskInput" placeholder="Enter a task...">
+        
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+
+        <button id="addTask">Add Task</button>
+    </div>
+
+    <div style="margin-top: 10px;">
+        <button id="showAll">Show All</button>
+        <button id="showCompleted">Show Completed</button>
+        <button id="showPending">Show Pending</button>
+    </div>
+
+    <ul id="taskList">
+        </ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
